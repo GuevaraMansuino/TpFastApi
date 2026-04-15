@@ -120,7 +120,7 @@ GET `/orders/{id}`
 
 ---
 
-### 📄 Listar órdenes (paginado)
+### 📄 Listar órdenes
 
 GET `/orders?offset=0&limit=10`
 
